@@ -1,1 +1,3 @@
 hello git
+
+今天学会了add和commit
